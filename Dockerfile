@@ -1,6 +1,6 @@
 # Both tools come from their official images, so Renovate can update them.
 # kubectl: keep within one minor version of the cluster.
-FROM --platform=linux/amd64 registry.k8s.io/kubectl:v1.36.6@sha256:0650805141538d13ccbb6bb9e0dd647bc415bc002898357970211c4d47224396 AS kubectl
+FROM --platform=linux/amd64 registry.k8s.io/kubectl:v1.38.0@sha256:7e9c684fa950b451d3e0a1a70f58ed5896873280819abdf83987bddbac65e9c5 AS kubectl
 FROM --platform=linux/amd64 amazon/aws-cli:2.44.5@sha256:ac9e777bb646806860458cb4f10d89301e3208f3c0e8d44dc20fc47af12d0835 AS awscli
 
 # Use Debian slim as the base image
